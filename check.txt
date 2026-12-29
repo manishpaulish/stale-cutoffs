@@ -1,0 +1,2 @@
+packed vs one option at a time, float32, 10 questions: largest log-probability difference 1.57e-05
+bfloat16 vs float32: 0.210
